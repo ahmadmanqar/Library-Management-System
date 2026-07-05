@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Qy9WoZZEQSHPKN9gvF0oY"
+uri = "file://reports/Graduation_Project1_Online_Library_AR.docx"
+type = "word_document"
+title = "تقرير مشروع التخرج الأول - عربي"
+
+[[outputs]]
+id = "9NqfjyjRxHdFMC3uZmQ6x"
+uri = "file://reports/Graduation_Project1_Online_Library_EN.docx"
+type = "word_document"
+title = "Graduation Project 1 Report - English"
