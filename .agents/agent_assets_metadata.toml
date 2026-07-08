@@ -12,3 +12,15 @@ id = "9NqfjyjRxHdFMC3uZmQ6x"
 uri = "file://reports/Graduation_Project1_Online_Library_EN.docx"
 type = "word_document"
 title = "Graduation Project 1 Report - English"
+
+[[outputs]]
+id = "9A3um8rdm05fiOEE3SgAZ"
+uri = "file://reports/Graduation_Project1_OLMS_EN_UoP.docx"
+type = "word_document"
+title = "GP1 Report – English (UoP Template)"
+
+[[outputs]]
+id = "eJHuxWADleWRockew-V_H"
+uri = "file://reports/Graduation_Project1_OLMS_AR_UoP.docx"
+type = "word_document"
+title = "تقرير مشروع التخرج 1 – عربي (قالب الجامعة)"
